@@ -1,0 +1,49 @@
+:host
+{
+  margin: 0;
+  color: #a144eb;
+}
+
+.about_me
+{
+  background-color: lightgrey;
+  height: 100px;
+  width: 500px;
+  text-align: center;
+  border-left: 6px solid red;
+  border-right: 6px solid blue;
+  border-top: 6px solid green;
+  border-bottom: 6px solid yellow;
+}
+
+nav
+{
+  display: flex;
+  background-color: yellow;
+  height: 50px;
+  text-align: center;
+  border-left: 6px solid red;
+  border-right: 6px solid blue;
+  border-top: 6px solid green;
+  border-bottom: 6px solid orange;
+  list-style-type: none;
+}
+
+nav li {
+  margin-right: 10px;
+  background-color: lightgreen;
+  width: 75px;
+  height: 30px;
+  transition: all 0.3s ease;
+}
+
+nav a
+{
+  text-decoration: none;
+  font-size: 20px;
+}
+
+nav li:hover
+{
+  background-color: lightblue;
+}
